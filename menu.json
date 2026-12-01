@@ -67,10 +67,10 @@
         "assets/img/platillos/edamame_01.jpg",
         "assets/img/platillos/edamame_02.jpg",
         "assets/img/platillos/edamame_03.jpg",
-        "assets/img/platillos/Edamame (1)jpg",
-        "assets/img/platillos/Edamame (2)jpg",
-        "assets/img/platillos/Edamame (3)jpg",
-        "assets/img/platillos/Edamame (4)jpg"
+        "assets/img/platillos/edamame_04.jpg",
+        "assets/img/platillos/edamame_05.jpg",
+        "assets/img/platillos/edamame_06.jpg",
+        "assets/img/platillos/edamame_07.jpg"
 
       ],
       "description": ""
@@ -94,7 +94,7 @@
         "assets/img/platillos/sunomono_thai_01.jpg",
         "assets/img/platillos/sunomono_thai_02.jpg",
         "assets/img/platillos/sunomono_thai_03.jpg",
-        "assets/img/platillos/Sunomono Thai.jpg"
+        "assets/img/platillos/sunomono_thai_04.jpg"
       ],
       "description": ""
     },
@@ -116,13 +116,13 @@
       "cat": "entradas",
       "name": "Gyoza de Wagyu",
       "price": 225,
-      "image": "assets/img/platillos/Gyozaw (1).jpg",
+      "image": "assets/img/platillos/Gyozaw_1.jpg",
       "gallery": [
-        "assets/img/platillos/Gyozaw (1).jpg",
-        "assets/img/platillos/Gyozaw (2).jpg",
-        "assets/img/platillos/Gyozaw (3).jpg",
-        "assets/img/platillos/Gyozas de Wagyu (1).jpg",
-        "assets/img/platillos/Gyozas de Wagyu (2).jpg"
+        "assets/img/platillos/Gyozaw_1.jpg",
+        "assets/img/platillos/Gyozaw_2.jpg",
+        "assets/img/platillos/Gyozaw_3.jpg",
+        "assets/img/platillos/Gyozaw_4.jpg",
+        "assets/img/platillos/Gyozaw_5.jpg"
       ],
       "description": ""
     },
@@ -150,12 +150,12 @@
       "cat": "osashimi",
       "name": "Akami",
       "price": 250,
-      "image": "assets/img/platillos/SASHIMI DE ATÚN.jpg",
+      "image": "assets/img/platillos/SASHIMI_DE_ATÚN_1.jpg",
       "gallery": [
-        "assets/img/platillos/SASHIMI DE ATÚN.jpg",
-        "assets/img/platillos/SASHIMI DE ATÚN (1).jpg",
-        "assets/img/platillos/SASHIMI DE ATÚN .jpg",
-        "assets/img/platillos/SASHIMI DE ATÚN_.jpg"
+        "assets/img/platillos/SASHIMI_DE_ATÚN_1.jpg",
+        "assets/img/platillos/SASHIMI_DE_ATÚN_2.jpg",
+        "assets/img/platillos/SASHIMI_DE_ATÚN_3.jpg",
+        "assets/img/platillos/SASHIMI_DE_ATÚN_4.jpg"
       ],
       "description": ""
     },
@@ -164,11 +164,11 @@
       "cat": "osashimi",
       "name": "Salmón",
       "price": 250,
-      "image": "assets/img/platillos/SASHIMI DE SALMÓN (1).jpg",
+      "image": "assets/img/platillos/SASHIMI_DE_SAL_MÓN_1.jpg",
       "gallery": [
-        "assets/img/platillos/SASHIMI DE SALMÓN (1).jpg",
-        "assets/img/platillos/SASHIMI DE SALMÓN (2).jpg",
-        "assets/img/platillos/SASHIMI DE SALMÓN.jpg"
+        "assets/img/platillos/SASHIMI_DE_SAL_MÓN_1.jpg",
+        "assets/img/platillos/SASHIMI_DE_SAL_MÓN_2.jpg",
+        "assets/img/platillos/SASHIMI_DE_SAL_MÓN_3.jpg"
       ],
       "description": ""
     },
@@ -177,14 +177,9 @@
       "cat": "osashimi",
       "name": "Mixto",
       "price": 270,
-      "image": "assets/img/platillos/SASHIMI PESCA DEL DÍA.jpg",
+      "image": "assets/img/platillos/.jpg",
       "gallery": [
-        "assets/img/platillos/SASHIMI PESCA DEL DÍA.jpg",
-        "assets/img/platillos/SASHIMI PESCA DEL DÍA (1).jpg",
-        "assets/img/platillos/SASHIMI PESCA DEL DÍA (2).jpg",
-        "assets/img/platillos/SASHIMI Sashimi Mixto (1).jpg",
-        "assets/img/platillos/SASHIMI Sashimi Mixto (2).jpg",
-        "assets/img/platillos/SASHIMI Sashimi Mixto (3).jpg"
+        "assets/img/platillos/.jpg"
       ],
       "description": ""
     },
@@ -193,10 +188,10 @@
       "cat": "osashimi",
       "name": "Chutoro",
       "price": 320,
-      "image": "assets/img/platillos/sashimitoro.jpg",
+      "image": "assets/img/platillos/sashimitoro_1.jpg",
       "gallery": [
-        "assets/img/platillos/sashimitoro.jpg",
-        "assets/img/platillos/sashimitoro (1).jpg"
+        "assets/img/platillos/sashimitoro_1.jpg",
+        "assets/img/platillos/sashimitoro_2.jpg"
       ],
       "description": ""
     },
@@ -216,12 +211,12 @@
       "cat": "osashimi",
       "name": "Wagyu",
       "price": 380,
-      "image": "assets/img/platillos/SASHIMI DE WAGYU(1).jpg",
+      "image": "assets/img/platillos/SASHIMI_DE_WAGYU_1.jpg",
       "gallery": [
-        "assets/img/platillos/SASHIMI DE WAGYU(1).jpg",
-        "assets/img/platillos/Sashimi de Wagyu (1).jpg",
-        "assets/img/platillos/Sashimi de Wagyu (2).jpg",
-        "assets/img/platillos/Sashimi de Wagyu (3).jpg"
+        "assets/img/platillos/SASHIMI_DE_WAGYU_1.jpg",
+        "assets/img/platillos/SASHIMI_DE_WAGYU_2.jpg",
+        "assets/img/platillos/SASHIMI_DE_WAGYU_3.jpg",
+        "assets/img/platillos/SASHIMI_DE_WAGYU_4.jpg"
       ],
       "description": ""
     },
@@ -231,9 +226,9 @@
       "cat": "sando",
       "name": "Tamago",
       "price": 175,
-      "image": "assets/img/platillos/TAMAGO SANDO.jpg",
+      "image": "assets/img/platillos/TAMAGO_SANDO_1.jpg",
       "gallery": [
-        "assets/img/platillos/TAMAGO SANDO.jpg"
+        "assets/img/platillos/TAMAGO_SANDO_1.jpg"
       ],
       "description": ""
     },
@@ -253,9 +248,9 @@
       "cat": "sando",
       "name": "Katsu Sando",
       "price": 235,
-      "image": "assets/img/platillos/KATSU SANDO.jpg",
+      "image": "assets/img/platillos/KATSU_SANDO.jpg",
       "gallery": [
-        "assets/img/platillos/KATSU SANDO.jpg"
+        "assets/img/platillos/KATSUSANDO.jpg"
       ],
       "description": ""
     },
@@ -337,10 +332,10 @@
       "cat": "nigiri",
       "name": "Wagyu",
       "price": 135,
-      "image": "assets/img/platillos/NIGIRI WAGYU.jpg",
+      "image": "assets/img/platillos/NIGIRI_WAGYU_1.jpg",
       "gallery": [
-        "assets/img/platillos/NIGIRI WAGYU.jpg",
-        "assets/img/platillos/NIGIRI WAGYU(3).jpg"
+        "assets/img/platillos/NIGIRI_WAGYU_1.jpg",
+        "assets/img/platillos/NIGIRI_WAGYU_2.jpg"
       ],
       "description": ""
     },
@@ -350,13 +345,13 @@
       "cat": "gohanmono",
       "name": "Poke de Atún",
       "price": 290,
-      "image": "assets/img/platillos/POKE DE ATÚN.jpg",
+      "image": "assets/img/platillos/POKE_DE_ATÚN_1.jpg",
       "gallery": [
-        "assets/img/platillos/POKE DE ATÚN.jpg",
-        "assets/img/platillos/POKE DE ATÚN (1).jpg",
-        "assets/img/platillos/POKE DE ATÚN (2).jpg",
-        "assets/img/platillos/POKE DE ATÚN .jpg",
-        "assets/img/platillos/POKE DE ATÚN_.jpg"
+        "assets/img/platillos/POKE_DE_ATÚN_1.jpg",
+        "assets/img/platillos/POKE_DE_ATÚN_2.jpg",
+        "assets/img/platillos/POKE_DE_ATÚN_3.jpg",
+        "assets/img/platillos/POKE_DE_ATÚN_4.jpg",
+        "assets/img/platillos/POKE_DE_ATÚN_5.jpg"
       ],
       "description": ""
     },
@@ -365,13 +360,12 @@
       "cat": "gohanmono",
       "name": "Poke de Salmón",
       "price": 290,
-      "image": "assets/img/platillos/POKE DE SALMÓN.jpg",
+      "image": "assets/img/platillos/POKE_DE_SALMÓN_1.jpg",
       "gallery": [
-        "assets/img/platillos/POKE DE SALMÓN.jpg",
-        "assets/img/platillos/POKE DE SALMÓN (1).jpg",
-        "assets/img/platillos/POKE DE SALMÓN (2).jpg",
-        "assets/img/platillos/POKE DE SALMÓN .jpg",
-        "assets/img/platillos/POKE DE SALMÓN(1).jpg"
+        "assets/img/platillos/POKE_DE_SALMÓN_1.jpg",
+        "assets/img/platillos/POKE_DE_SALMÓN_2.jpg",
+        "assets/img/platillos/POKE_DE_SALMÓN_3.jpg",
+        "assets/img/platillos/POKE_DE_SALMÓN_4.jpg"
       ],
       "description": ""
     },
@@ -380,13 +374,13 @@
       "cat": "gohanmono",
       "name": "Poke de Camarón",
       "price": 325,
-      "image": "assets/img/platillos/POKE DE CAMARÓN.jpg",
+      "image": "assets/img/platillos/POKE_DE_CAMARÓN_1.jpg",
       "gallery": [
-        "assets/img/platillos/POKE DE CAMARÓN.jpg",
-        "assets/img/platillos/POKE DE CAMARON.jpg",
-        "assets/img/platillos/Poke de Camarón (1).jpg",
-        "assets/img/platillos/Poke de Camarón (2).jpg",
-        "assets/img/platillos/Poke de Camarón (3).jpg"
+        "assets/img/platillos/POKE_DE_CAMARÓN_1.jpg",
+        "assets/img/platillos/POKE_DE_CAMARÓN_2.jpg",
+        "assets/img/platillos/POKE_DE_CAMARÓN_3.jpg",
+        "assets/img/platillos/POKE_DE_CAMARÓN_4.jpg",
+        "assets/img/platillos/POKE_DE_CAMARÓN_5.jpg"
       ],
       "description": ""
     },
@@ -404,12 +398,14 @@
       "cat": "gohanmono",
       "name": "Curry Japonés",
       "price": 305,
-      "image": "assets/img/platillos/CURRY JAPONÉS.jpg",
+      "image": "assets/img/platillos/curry_japones_1.jpg",
       "gallery": [
-        "assets/img/platillos/CURRY JAPONÉS.jpg",
-        "assets/img/platillos/CURRY JAPONÉS (1).jpg",
-        "assets/img/platillos/CURRY JAPONÉS(1).jpg",
-        "assets/img/platillos/CURRY JAPONÉS Y SASHIMI DE ATÚN.jpg"
+        "assets/img/platillos/curry_japones_1.jpg",
+        "assets/img/platillos/curry_japones_2.jpg",
+        "assets/img/platillos/curry_japones_3.jpg",
+        "assets/img/platillos/curry_japones_4.jpg",
+        "assets/img/platillos/curry_japones_5.jpg",
+        "assets/img/platillos/curry_japones_6.jpg"
       ],
       "description": ""
     },
@@ -419,16 +415,14 @@
       "cat": "rollos",
       "name": "Tekka Aguacate",
       "price": 125,
-      "image": "assets/img/platillos/ROLLO TEKKA AGUACATE.jpg",
+      "image": "assets/img/platillos/ROLLO_TEKKA_AGUACATE_1.jpg",
       "gallery": [
-        "assets/img/platillos/ROLLO TEKKA AGUACATE.jpg",
-        "assets/img/platillos/ROLLO TEKKA AGUACATE (1).jpg",
-        "assets/img/platillos/ROLLO TEKKA AGUACATE(1).jpg",
-        "assets/img/platillos/ROLLO Tekka Aguacate (1).jpg",
-        "assets/img/platillos/ROLLO Tekka Aguacate (2).jpg",
-        "assets/img/platillos/ROLLO Tekka Aguacate (3).jpg",
-        "assets/img/platillos/ROLLO Tekka Aguacate (4).jpg",
-        "assets/img/platillos/ROLLO Tekka Aguacate (5).jpg"
+        "assets/img/platillos/ROLLO_TEKKA_AGUACATE_1.jpg",
+        "assets/img/platillos/ROLLO_TEKKA_AGUACATE_2.jpg",
+        "assets/img/platillos/ROLLO_TEKKA_AGUACATE_3.jpg",
+        "assets/img/platillos/ROLLO_TEKKA_AGUACATE_4.jpg",
+        "assets/img/platillos/ROLLO_TEKKA_AGUACATE_5.jpg",
+        "assets/img/platillos/ROLLO_TEKKA_AGUACATE_6.jpg"
       ],
       "description": ""
     },
@@ -437,11 +431,11 @@
       "cat": "rollos",
       "name": "Salmón Aguacate",
       "price": 125,
-      "image": "assets/img/platillos/ROLLO DE SALMÓN AGUACATE .jpg",
+      "image": "assets/img/platillos/ROLLO_DE_SALMÓN_AGUACATE_1.jpg",
       "gallery": [
-        "assets/img/platillos/ROLLO DE SALMÓN AGUACATE .jpg",
-        "assets/img/platillos/ROLLO DE SALMÓN AGUACATE_.jpg",
-        "assets/img/platillos/ROLLO SALMÓN AGUACATE .jpg"
+        "assets/img/platillos/ROLLO_DE_SALMÓN_AGUACATE_1 .jpg",
+        "assets/img/platillos/ROLLO_DE_SALMÓN_AGUACATE_2 .jpg",
+        "assets/img/platillos/ROLLO_DE_SALMÓN_AGUACATE_3 .jpg"
       ],
       "description": ""
     },
@@ -450,12 +444,12 @@
       "cat": "rollos",
       "name": "Veggie Roll",
       "price": 135,
-      "image": "assets/img/platillos/VEGGIE ROLL.jpg",
+      "image": "assets/img/platillos/VEGGIE_ROLL_1.jpg",
       "gallery": [
-        "assets/img/platillos/VEGGIE ROLL.jpg",
-        "assets/img/platillos/Veggie Roll (1).jpg",
-        "assets/img/platillos/Veggie Roll (2).jpg",
-        "assets/img/platillos/Veggie Roll (3).jpg"
+        "assets/img/platillos/VEGGIE_ROLL_1.jpg",
+        "assets/img/platillos/VEGGIE_ROLL_2.jpg",
+        "assets/img/platillos/VEGGIE_ROLL_3.jpg",
+        "assets/img/platillos/VEGGIE_ROLL_4.jpg"
       ],
       "description": ""
     },
@@ -464,10 +458,12 @@
       "cat": "rollos",
       "name": "Ebi Fry Roll",
       "price": 155,
-      "image": "assets/img/platillos/EBI FRY ROLL.jpg",
+      "image": "assets/img/platillos/EBI_FRY_ROLL_1.jpg",
       "gallery": [
-        "assets/img/platillos/Ebi Fry Roll (1).jpg",
-        "assets/img/platillos/Ebi Fry Roll (2).jpg"
+        "assets/img/platillos/EBI_FRY_ROLL_1.jpg",
+        "assets/img/platillos/EBI_FRY_ROLL_2.jpg",
+        "assets/img/platillos/EBI_FRY_ROLL_3.jpg",
+        "assets/img/platillos/EBI_FRY_ROLL_4.jpg"
       ],
       "description": ""
     },
@@ -476,9 +472,9 @@
       "cat": "rollos",
       "name": "Spicy Tuna",
       "price": 165,
-      "image": "assets/img/platillos/ROLLO SPICY TUNA_.jpg",
+      "image": "assets/img/platillos/ROLLO_SPICY_TUNA.jpg",
       "gallery": [
-        "assets/img/platillos/ROLLO SPICY TUNA_.jpg"
+        "assets/img/platillos/ROLLO_SPICY_TUNA.jpg"
       ],
       "description": ""
     },
@@ -487,11 +483,11 @@
       "cat": "rollos",
       "name": "Salmón Aburi",
       "price": 165,
-      "image": "assets/img/platillos/SALMÓN ABURI.jpg",
+      "image": "assets/img/platillos/SALMÓN_ABURI_1.jpg",
       "gallery": [
-        "assets/img/platillos/SALMÓN ABURI.jpg",
-        "assets/img/platillos/SALMÓN ABURI (1).jpg",
-        "assets/img/platillos/ROLLO SALMÓN ABURI(1).jpg"
+        "assets/img/platillos/SALMÓN_ABURI_1.jpg",
+        "assets/img/platillos/SALMÓN_ABURI_2.jpg",
+        "assets/img/platillos/SALMÓN_ABURI_3.jpg"
       ],
       "description": ""
     },
@@ -510,8 +506,10 @@
       "cat": "onigiri",
       "name": "Atún",
       "price": 60,
-      "image": "",
-      "gallery": [],
+      "image": "assets/img/platillos/ONIGIRI_DE_ATÚN_1.jpg",
+      "gallery": [
+        "assets/img/platillos/ONIGIRI_DE_ATÚN_1.jpg"
+      ],
       "description": ""
     },
     {
@@ -519,8 +517,10 @@
       "cat": "onigiri",
       "name": "Salmón",
       "price": 60,
-      "image": "",
-      "gallery": [],
+      "image": "assets/img/platillos/ONIGIRI_DE_SALMÓN_1.jpg",
+      "gallery": [
+        "assets/img/platillos/ONIGIRI_DE_SALMÓN_1.jpg"
+      ],
       "description": ""
     },
     {
@@ -528,8 +528,10 @@
       "cat": "onigiri",
       "name": "Camarón",
       "price": 60,
-      "image": "",
-      "gallery": [],
+      "image": "assets/img/platillos/ONIGIRI_DE_CAMARÓN_1.jpg",
+      "gallery": [
+        "assets/img/platillos/ONIGIRI_DE_CAMARÓN_1.jpg"
+      ],
       "description": ""
     },
 
@@ -538,8 +540,10 @@
       "cat": "postre",
       "name": "Helado de Matcha",
       "price": 80,
-      "image": "",
-      "gallery": [],
+      "image": "assets/img/platillos/HELA_DO_MATCHA.jpg",
+      "gallery": [
+        "assets/img/platillos/HELA_DO_MATCHA.jpg"
+      ],
       "description": ""
     },
     {
@@ -558,8 +562,10 @@
       "cat": "postre",
       "name": "Ichigo Sando",
       "price": 145,
-      "image": "",
-      "gallery": [],
+      "image": "assets/img/platillos/ICHIGO_SANDO.jpg",
+      "gallery": [
+        "assets/img/platillos/ICHIGO_SANDO.jpg"
+      ],
       "description": ""
     },
     {
@@ -579,8 +585,10 @@
       "cat": "postre",
       "name": "Rollo de Tiramisú",
       "price": 60,
-      "image": "",
-      "gallery": [],
+      "image": "assets/img/platillos/ROLLO_DE_TIRAMISÚ.jpg",
+      "gallery": [
+        "assets/img/platillos/ROLLO_DE_TIRAMISÚ.jpg"
+      ],
       "description": ""
     },
     {
@@ -588,8 +596,10 @@
       "cat": "postre",
       "name": "Tarta de Plátano",
       "price": 65,
-      "image": "",
-      "gallery": [],
+      "image": "assets/img/platillos/TARTA_DE_PLÁTANO.jpg",
+      "gallery": [
+        "assets/img/platillos/TARTA_DE_PLÁTANO.jpg"
+      ],
       "description": ""
     },
     {
@@ -597,8 +607,8 @@
       "cat": "postre",
       "name": "Éclair de Matcha",
       "price": 70,
-      "image": "",
-      "gallery": [],
+      "image": "assets/img/platillos/echair.png",
+      "gallery": ["assets/img/platillos/echair.png"],
       "description": ""
     },
 
@@ -609,8 +619,10 @@
       "price": 58,
       "extra": "12 oz",
       "sub": "Calientes",
-      "image": "",
-      "gallery": [],
+      "image": "assets/img/platillos/CAFE_MÉTODO_V60.jpg",
+      "gallery": [
+        "assets/img/platillos/CAFE_MÉTODO_V60.jpg"
+      ],
       "description": ""
     },
     {
@@ -620,8 +632,10 @@
       "price": 42,
       "extra": "12 oz",
       "sub": "Calientes",
-      "image": "",
-      "gallery": [],
+      "image": "assets/img/platillos/INFUSIONES_DE_TÉ.jpg",
+      "gallery": [
+        "assets/img/platillos/INFUSIONES_DE_TÉ.jpg"
+      ],
       "description": ""
     },
     {
@@ -631,8 +645,10 @@
       "price": 55,
       "extra": "12 oz",
       "sub": "Calientes",
-      "image": "",
-      "gallery": [],
+      "image": "assets/img/platillos/CAPUCHINO.jpg",
+      "gallery": [
+        "assets/img/platillos/CAPUCHINO.jpg"
+      ],
       "description": ""
     },
     {
@@ -641,8 +657,10 @@
       "name": "Espresso",
       "price": 40,
       "sub": "Calientes",
-      "image": "",
-      "gallery": [],
+      "image": "assets/img/platillos/ESPRESSO.jpg",
+      "gallery": [
+        "assets/img/platillos/ESPRESSO.jpg"
+      ],
       "description": ""
     },
     {
@@ -652,8 +670,10 @@
       "price": 65,
       "extra": "500 ml",
       "sub": "Frías",
-      "image": "",
-      "gallery": [],
+      "image": "assets/img/platillos/TE_VERDE.jpg",
+      "gallery": [
+        "assets/img/platillos/TE_VERDE.jpg"
+      ],
       "description": ""
     },
     {
@@ -663,8 +683,10 @@
       "price": 75,
       "extra": "355 ml",
       "sub": "Frías",
-      "image": "",
-      "gallery": [],
+      "image": "assets/img/platillos/MATCHA_LATTE.jpg",
+      "gallery": [
+        "assets/img/platillos/MATCHA_LATTE.jpg"
+      ],
       "description": ""
     },
     {
@@ -674,8 +696,10 @@
       "price": 50,
       "extra": "355 ml",
       "sub": "Frías",
-      "image": "",
-      "gallery": [],
+      "image": "assets/img/platillos/CALPIS.jpg",
+      "gallery": [
+        "assets/img/platillos/CALPIS.jpg"
+      ],
       "description": ""
     },
     {
@@ -685,8 +709,10 @@
       "price": 85,
       "extra": "200 ml · Yuzu, Fresa, Lychee",
       "sub": "Frías",
-      "image": "",
-      "gallery": [],
+      "image": "assets/img/platillos/RAMUNE.jpg",
+      "gallery": [
+        "assets/img/platillos/RAMUNE.jpg"
+      ],
       "description": ""
     },
     {
@@ -696,8 +722,10 @@
       "price": 50,
       "extra": "355 ml · Topo Chico, Coca-Cola, Coca-Cola Zero, Sidral, Sprite",
       "sub": "Frías",
-      "image": "",
-      "gallery": [],
+      "image": "assets/img/platillos/REFRESCOS.jpg",
+      "gallery": [
+        "assets/img/platillos/REFRESCOS.jpg"
+      ],
       "description": ""
     },
     {
@@ -707,8 +735,16 @@
       "price": 135,
       "extra": "5 oz",
       "sub": "Sake",
-      "image": "",
-      "gallery": [],
+      "image": "assets/img/platillos/Sake_1.jpg",
+      "gallery": [
+        "assets/img/platillos/Sake_1.jpg",
+        "assets/img/platillos/Sake_2.jpg",
+        "assets/img/platillos/Sake_3.jpg",
+        "assets/img/platillos/Sake_4.jpg",
+        "assets/img/platillos/Sake_5.jpg",
+        "assets/img/platillos/Sake_6.jpg",
+        "assets/img/platillos/Sake_7.jpg"
+      ],
       "description": ""
     },
     {
@@ -718,8 +754,10 @@
       "price": 145,
       "extra": "355 ml",
       "sub": "Sake y otras bebidas alcohólicas",
-      "image": "",
-      "gallery": [],
+      "image": "assets/img/platillos/SAPPORO.jpg",
+      "gallery": [
+        "assets/img/platillos/SAPPORO.jpg"
+      ],
       "description": ""
     },
     {
@@ -729,8 +767,10 @@
       "price": 150,
       "extra": "5 oz · Chardonnay",
       "sub": "Sake y otras bebidas alcohólicas",
-      "image": "",
-      "gallery": [],
+      "image": "assets/img/platillos/VINO_BLANCO.jpg",
+      "gallery": [
+        "assets/img/platillos/VINO_BLANCO.jpg"
+      ],
       "description": ""
     },
     {
@@ -740,8 +780,10 @@
       "price": 180,
       "extra": "5 oz · Pinot Noir",
       "sub": "Sake y otras bebidas alcohólicas",
-      "image": "",
-      "gallery": [],
+      "image": "assets/img/platillos/VINO_TINTO.jpg",
+      "gallery": [
+        "assets/img/platillos/VINO_TINTO.jpg"
+      ],
       "description": ""
     }
   ]
